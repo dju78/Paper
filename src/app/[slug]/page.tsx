@@ -277,6 +277,28 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </section>
             )}
 
+            {pub.cited_by && pub.cited_by.length > 0 && (
+              <section style={{ marginBottom: '3rem', borderTop: '1px solid var(--border)', paddingTop: '2.5rem' }}>
+                <h2 style={{ marginBottom: '1.25rem' }}>Cited In</h2>
+                <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '1rem' }}>
+                  {pub.cited_by.map((c, i) => (
+                    <li key={i} style={{ padding: '1rem 1.25rem', background: '#F8FAFC', border: '1px solid var(--border)', borderLeft: '4px solid var(--accent)', borderRadius: '8px' }}>
+                      <div style={{ fontWeight: 600, color: 'var(--primary)', lineHeight: 1.5 }}>
+                        {c.url ? (
+                          <a href={c.url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>{c.title}</a>
+                        ) : c.title}
+                      </div>
+                      {(c.journal || c.year) && (
+                        <div style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginTop: '0.35rem' }}>
+                          {c.journal && <em>{c.journal}</em>}{c.journal && c.year ? ', ' : ''}{c.year}
+                        </div>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
             <h2 style={{ marginBottom: '1rem' }}>Keywords &amp; Topics</h2>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '3rem' }}>
               {pub.topics?.map(topic => (

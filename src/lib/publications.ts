@@ -22,6 +22,7 @@ export interface Publication {
   youtube_url?: string;
   citation_bibtex?: string;
   citation_apa?: string;
+  cited_by?: { title: string; journal?: string; year?: number | string; url?: string }[];
   abstract: string;
   contentHtml: string;
 }
