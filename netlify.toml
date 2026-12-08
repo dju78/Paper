@@ -1,6 +1,9 @@
 [build]
-  command = "pip install scholarly && python scripts/fetch_scholar_metrics.py && npm run build"
+  command = "pip install -r requirements.txt && (python scripts/fetch_scholar_metrics.py || echo 'Scholar fetch failed, using saved metrics') && npm run build"
   publish = "out"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
 
 [[headers]]
   for = "/_next/static/*"
