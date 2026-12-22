@@ -10,6 +10,9 @@ export interface Publication {
   slug: string;
   title: string;
   year: number;
+  publication_date?: string;
+  isbn?: string;
+  pages?: number;
   type: string;
   topics: string[];
   cover_image?: string;
@@ -49,7 +52,7 @@ export async function getAllPublications(): Promise<Publication[]> {
     })
   );
 
-  return allPostsData.sort((a, b) => (a.year < b.year ? 1 : -1));
+  return allPostsData.sort((a, b) => b.year - a.year || (b.publication_date || `${b.year}-01-01`).localeCompare(a.publication_date || `${a.year}-01-01`));
 }
 
 export async function getPublicationData(slug: string): Promise<Publication> {
