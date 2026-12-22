@@ -28,7 +28,8 @@ export async function generateMetadata(
       description,
       url: `${BASE_URL}/${slug}`,
       type: 'article',
-      publishedTime: `${pub.year}-01-01`,
+      publishedTime: pub.publication_date || `${pub.year}-01-01`,
+      ...(pub.cover_image ? { images: [pub.cover_image.startsWith("http") ? pub.cover_image : `${BASE_URL}${pub.cover_image.startsWith("/") ? "" : "/"}${pub.cover_image}`] } : {}),
       authors: ['Daramola Joseph Omoyele'],
     },
     twitter: {
@@ -46,9 +47,9 @@ function getYouTubeId(url: string) {
 }
 
 function ArticleJsonLd({ pub }: { pub: Publication }) {
-  const isBook = pub.type === 'Book';
+  const isBook = pub.type === 'Book' || pub.type === 'Books / Handbooks';
   const pageUrl = `${BASE_URL}/${pub.slug}`;
-  const datePublished = `${pub.year}-01-01`;
+  const datePublished = pub.publication_date || `${pub.year}-01-01`;
 
   // Article rich results need an absolute image URL; fall back to the site logo.
   const imageUrl = pub.cover_image
@@ -94,6 +95,9 @@ function ArticleJsonLd({ pub }: { pub: Publication }) {
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     url: pageUrl,
     inLanguage: 'en',
+    ...(isBook && pub.isbn ? { isbn: pub.isbn, bookFormat: 'https://schema.org/Paperback' } : {}),
+    ...(isBook && pub.pages ? { numberOfPages: pub.pages } : {}),
+    ...(isBook && pub.external_url ? { sameAs: pub.external_url } : {}),
     keywords: pub.topics?.join(', '),
     ...(pub.doi
       ? {
