@@ -85,6 +85,7 @@ const jsonLd = {
         'https://scholar.google.co.uk/citations?user=gw0w3s4AAAAJ&hl=en',
         'https://www.linkedin.com/in/daramola-omoyele-bbb006244/',
         'https://github.com/dju78',
+        'https://www.amazon.com/author/daramola_omoyele',
       ],
     },
     {
@@ -141,6 +142,7 @@ export default function RootLayout({
         </main>
         <footer style={{ background: 'white', padding: '3rem 0', borderTop: '1px solid var(--border)', textAlign: 'center' }}>
           <div className="container">
+            <p style={{ marginBottom: '1rem' }}><a className="btn-outline" href="https://www.amazon.com/author/daramola_omoyele" target="_blank" rel="noopener noreferrer">View all books on Amazon</a></p>
             <p className="text-muted">© 2026 Daramola Joseph Omoyele. All rights reserved.</p>
           </div>
         </footer>
