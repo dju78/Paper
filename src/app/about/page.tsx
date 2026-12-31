@@ -5,11 +5,11 @@ import scholarMetrics from '../../data/scholar_metrics.json';
 
 export const metadata: Metadata = {
   title: 'About | Daramola Joseph Omoyele',
-  description: 'Economist and data analyst researching tax administration, digital governance and development economics. MSc, University of Essex. Founder of Jomovate Digital Labs.',
+  description: 'Economist, business intelligence analyst and founder of Jomovate Digital Labs, researching tax administration, digital governance and development economics.',
   alternates: { canonical: 'https://omoyelejd.co.uk/about' },
   openGraph: {
     title: 'About Daramola Joseph Omoyele',
-    description: 'Economist and Data Analyst specialising in digital governance, tax administration, and development economics.',
+    description: 'Economist, data and business intelligence analyst, policy researcher and founder of Jomovate Digital Labs.',
     url: 'https://omoyelejd.co.uk/about',
     type: 'profile',
     images: ['/new-logo.png'],
@@ -28,14 +28,16 @@ const personJsonLd = {
     'https://www.linkedin.com/in/joseph-omoyele-bbb006244/',
     'https://github.com/dju78',
   ],
-  jobTitle: 'Economist & Data Analyst',
-  worksFor: {
-    '@type': 'Organization',
-    name: 'Univelcity Computing',
-    address: { '@type': 'PostalAddress', addressCountry: 'GB' },
-  },
+  jobTitle: ['Economist', 'Data & Business Intelligence Analyst', 'Founder & Product Business Analyst'],
+  worksFor: [
+    { '@type': 'Organization', name: 'Jomovate Digital Labs', url: 'https://jomovate.com' },
+    { '@type': 'Organization', name: 'Univelcity Computing' },
+  ],
   email: 'mailto:dju78@omoyelejd.co.uk',
   knowsAbout: [
+    'Business Intelligence',
+    'Data Analytics',
+    'Power BI',
     'Digital Governance',
     'Tax Administration and Compliance',
     'Applied Econometrics',
@@ -58,21 +60,21 @@ export default async function AboutPage() {
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <h1 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>Daramola Joseph Omoyele</h1>
           <p style={{ color: 'var(--accent)', fontWeight: '600', fontSize: '1.1rem', marginBottom: '3rem' }}>
-            Economist · Data Analyst · Regulatory &amp; Policy Analytics Specialist
+            Economist · Data &amp; Business Intelligence Analyst · Policy Researcher<br />Founder, Jomovate Digital Labs
           </p>
 
           <section style={{ marginBottom: '4rem' }}>
             <p className="lead" style={{ marginBottom: '1.5rem' }}>
-              Daramola Joseph Omoyele is an economist, research and data analyst, and founder of <a href="https://jomovate.com" style={{ textDecoration: 'underline' }}>Jomovate Digital Labs</a>. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a member of a professional accountancy body in Nigeria. His work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
+              Daramola Joseph Omoyele is an economist, data and business intelligence analyst, and policy researcher. He is the Founder and Product Business Analyst of <a href="https://jomovate.com" style={{ textDecoration: 'underline' }}>Jomovate Digital Labs</a>, where he designs dashboards, reporting systems and business applications that help organisations make better decisions. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a member of a professional accountancy body in Nigeria.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
-              He currently works in the private sector with Univelcity Computing in the United Kingdom, where he contributes to data-driven analysis, reporting systems, dashboard development, and governance-focused analytics. His work emphasises data quality, analytical rigour, and the production of practical insight for decision-makers operating in complex policy and operational environments.
+              He also works with Univelcity Computing in the United Kingdom as a Data and Finance Analyst, contributing to statistical analysis, dashboard development, reporting and data quality. Across both roles he uses SQL, Power BI, R, Python and Excel to turn data into clear insight for decision makers.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
-              Before this, he developed substantial experience in the public service, where he worked on financial analysis, policy reporting, performance assessment, and administrative data improvement. These roles strengthened his interest in institutional performance, compliance systems, public accountability, and the practical realities of governance.
+              Before this, he worked in the public service in Nigeria on financial analysis, performance reporting and administrative data improvement. These roles strengthened his interest in institutional performance, compliance systems and public accountability.
             </p>
             <p style={{ lineHeight: '1.9' }}>
-              His broader academic and professional interests include development economics, tax administration, digital governance, applied econometrics, and institutional reform. Across both research and practice, he is committed to evidence-based work that connects quantitative analysis with real-world policy challenges.
+              His research covers tax administration, digital governance, development economics and applied econometrics, with a focus on how administrative systems shape economic behaviour and policy results. He also writes practical books on business intelligence, Power BI and the use of AI in data analysis.
             </p>
           </section>
 
@@ -107,9 +109,10 @@ export default async function AboutPage() {
           </section>
 
           <section style={{ marginBottom: '4rem' }}>
-            <h2 style={{ marginBottom: '1.5rem', color: 'var(--primary)', fontSize: '1.6rem' }}>Research &amp; Policy Interests</h2>
+            <h2 style={{ marginBottom: '1.5rem', color: 'var(--primary)', fontSize: '1.6rem' }}>Research &amp; Professional Interests</h2>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '1.5rem' }}>
               {[
+                { title: 'Business Intelligence & Analytics', body: 'Power BI dashboards, performance reporting, data quality, and the responsible use of AI in analysis.' },
                 { title: 'Digital Governance', body: 'Interoperability of identity systems, digital tax administration, and the UK Making Tax Digital regime.' },
                 { title: 'Political Economy', body: 'State capacity in emerging economies, electoral participation, and the institutional role of religion.' },
                 { title: 'Applied Econometrics', body: 'NARDL frameworks, wavelet coherence analysis, panel ARDL, and macroeconomic dynamics.' },

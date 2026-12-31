@@ -14,17 +14,17 @@ export default async function Page() {
             Daramola Joseph Omoyele
           </h1>
           <p style={{ color: 'var(--accent)', fontWeight: '600', fontSize: '1rem', marginBottom: '2.5rem', letterSpacing: '0.01em' }}>
-            Economist · Data Analyst · Regulatory &amp; Policy Analytics Specialist
+            Economist · Data &amp; Business Intelligence Analyst · Policy Researcher<br />Founder, Jomovate Digital Labs
           </p>
 
           <p style={{ fontSize: '1.1rem', lineHeight: '1.9', marginBottom: '1.25rem', color: 'var(--text-main)' }}>
-            Daramola Joseph Omoyele is an economist, research and data analyst, and founder of <a href="https://jomovate.com" style={{ textDecoration: 'underline' }}>Jomovate Digital Labs</a>. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a member of a professional accountancy body in Nigeria. His work focuses on the intersection of public policy, regulatory governance, digital administration, and applied economic analysis. His research explores how institutions, compliance systems, and administrative design influence economic outcomes, public accountability, and state capacity.
+            Daramola Joseph Omoyele is an economist, data and business intelligence analyst, and policy researcher. He is the Founder and Product Business Analyst of <a href="https://jomovate.com" style={{ textDecoration: 'underline' }}>Jomovate Digital Labs</a>, where he designs dashboards, reporting systems and business applications that help organisations make better decisions. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a member of a professional accountancy body in Nigeria.
           </p>
           <p style={{ fontSize: '1.1rem', lineHeight: '1.9', marginBottom: '1.25rem', color: 'var(--text-main)' }}>
-            With experience spanning both private-sector analytics and public service, he brings a practical and interdisciplinary perspective to questions of development, taxation, digital governance, and institutional performance. His work is guided by a commitment to rigorous, policy-relevant research that connects empirical analysis with real-world governance challenges.
+            His research examines how institutions, tax and compliance systems, and administrative design influence economic outcomes, public accountability and state capacity. He also writes practical books on business intelligence, Power BI and the use of AI in data analysis. With experience in both private sector analytics and public service, he connects rigorous evidence with the decisions that governments and businesses have to make.
           </p>
           <p style={{ fontSize: '1.05rem', lineHeight: '1.9', color: 'var(--text-muted)', fontStyle: 'italic' }}>
-            This website presents a collection of his publications, policy contributions, and analytical work.
+            This website presents his journal articles, working papers, policy contributions and books.
           </p>
         </div>
 

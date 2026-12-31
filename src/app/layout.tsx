@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://omoyelejd.co.uk'),
-  title: 'Daramola Joseph Omoyele | Economist, Policy Researcher & Data Analyst',
-  description: 'Research by Daramola Joseph Omoyele on tax administration, digital governance and development economics: journal articles, working papers and books.',
+  title: 'Daramola Joseph Omoyele | Economist & Business Intelligence Analyst',
+  description: 'Economist, business intelligence analyst and founder of Jomovate Digital Labs. Research on tax, digital governance and development economics, plus books.',
   openGraph: {
     title: 'Research & Publications | Daramola Joseph Omoyele',
     description: 'Academic repository and research portfolio focused on Digital Governance, Tax Policy, and Political Economy.',
@@ -35,7 +35,9 @@ export const metadata: Metadata = {
     'DJO',
     'Economist',
     'Data Analyst',
-    'Regulatory and Policy Analytics',
+    'Business Intelligence',
+    'Policy Researcher',
+    'Jomovate Digital Labs',
     'Tax Policy',
     'Digital Governance',
     'Development Economics',
@@ -70,14 +72,13 @@ const jsonLd = {
       image: 'https://omoyelejd.co.uk/new-logo.png',
       jobTitle: [
         'Economist',
-        'Data Analyst',
-        'Regulatory & Policy Analytics Specialist',
+        'Data & Business Intelligence Analyst',
+        'Founder & Product Business Analyst',
       ],
-      worksFor: {
-        '@type': 'Organization',
-        name: 'Univelcity Computing',
-        address: { '@type': 'PostalAddress', addressCountry: 'GB' },
-      },
+      worksFor: [
+        { '@type': 'Organization', name: 'Jomovate Digital Labs', url: 'https://jomovate.com' },
+        { '@type': 'Organization', name: 'Univelcity Computing' },
+      ],
       alumniOf: [
         { '@type': 'CollegeOrUniversity', name: 'University of Essex' },
         { '@type': 'CollegeOrUniversity', name: 'University of Ilorin' },
