@@ -284,3 +284,13 @@ main {
     gap: 0.5rem 1rem;
   }
 }
+
+select {
+  max-width: 100%;
+}
+
+/* Chart labels may extend slightly beyond the drawing area on phones */
+.recharts-wrapper,
+.recharts-surface {
+  overflow: visible;
+}

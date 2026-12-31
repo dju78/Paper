@@ -1,5 +1,5 @@
 ---
-title: "Early Compliance Note: Residency Tax Orientation Statement"
+title: "Early Compliance Note: Residency Tax Orientation Statement (RTOS): Improving Early Compliance for Individuals Becoming UK Tax Residents"
 year: 2026
 type: Working Papers / Preprints
 journal: SSRN
@@ -10,7 +10,7 @@ topics:
   - UK Policy and Administrative Reform
   - Public Policy
 cover_image: ""
-external_url: http://dx.doi.org/10.2139/ssrn.6394419
+external_url: https://doi.org/10.2139/ssrn.6394419
 citation_apa: "Omoyele, D. J. (2026). Early compliance note: Residency Tax Orientation
   Statement (RTOS). Improving early compliance for individuals becoming UK tax
   residents. SSRN. https://ssrn.com/abstract=6394419"
@@ -32,4 +32,5 @@ abstract: This policy note proposes a Residency Tax Orientation Statement
   lower the number of costly multi-year investigations. The proposal
   demonstrates how a low-cost behavioural intervention within existing digital
   infrastructure could strengthen preventative compliance in the UK tax system.
+citation_bibtex: "@misc{omoyele2026rtos,\n  title={Early Compliance Note: Residency Tax Orientation Statement (RTOS): Improving Early Compliance for Individuals Becoming UK Tax Residents},\n  author={Omoyele, Daramola Joseph},\n  year={2026},\n  publisher={SSRN},\n  doi={10.2139/ssrn.6394419}\n}"
 ---

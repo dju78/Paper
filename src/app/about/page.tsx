@@ -5,13 +5,14 @@ import scholarMetrics from '../../data/scholar_metrics.json';
 
 export const metadata: Metadata = {
   title: 'About | Daramola Joseph Omoyele',
-  description: 'Learn about Daramola Joseph Omoyele — Economist and Data Analyst with 15+ years of experience in applied econometrics, digital governance, and public policy.',
+  description: 'Economist and data analyst researching tax administration, digital governance and development economics. MSc, University of Essex. Founder of Jomovate Digital Labs.',
   alternates: { canonical: 'https://omoyelejd.co.uk/about' },
   openGraph: {
     title: 'About Daramola Joseph Omoyele',
     description: 'Economist and Data Analyst specialising in digital governance, tax administration, and development economics.',
     url: 'https://omoyelejd.co.uk/about',
     type: 'profile',
+    images: ['/new-logo.png'],
   },
 };
 
@@ -24,7 +25,7 @@ const personJsonLd = {
     'https://daramolajo.co.uk',
     'https://orcid.org/0009-0006-0347-0499',
     'https://scholar.google.co.uk/citations?user=gw0w3s4AAAAJ&hl=en',
-    'https://www.linkedin.com/in/daramola-omoyele-bbb006244/',
+    'https://www.linkedin.com/in/joseph-omoyele-bbb006244/',
     'https://github.com/dju78',
   ],
   jobTitle: 'Economist & Data Analyst',
@@ -62,7 +63,7 @@ export default async function AboutPage() {
 
           <section style={{ marginBottom: '4rem' }}>
             <p className="lead" style={{ marginBottom: '1.5rem' }}>
-              Daramola Joseph Omoyele is an economist, research and data analyst, and founder of Jomovate Digital Labs. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a Certified National Accountant (Nigeria). His work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
+              Daramola Joseph Omoyele is an economist, research and data analyst, and founder of <a href="https://jomovate.com" style={{ textDecoration: 'underline' }}>Jomovate Digital Labs</a>. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a Certified National Accountant (Nigeria). His work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
               He currently works in the private sector with Univelcity Computing in the United Kingdom, where he contributes to data-driven analysis, reporting systems, dashboard development, and governance-focused analytics. His work emphasises data quality, analytical rigour, and the production of practical insight for decision-makers operating in complex policy and operational environments.
@@ -130,7 +131,7 @@ export default async function AboutPage() {
           </section>
 
           <section style={{ marginBottom: '4rem' }}>
-            <h2 style={{ marginBottom: '1.5rem', color: 'var(--primary)', fontSize: '1.6rem' }}>Selected Publication Highlights</h2>
+            <h2 style={{ marginBottom: '1.5rem', color: 'var(--primary)', fontSize: '1.6rem' }}>All Publications</h2>
             <ul style={{ listStyle: 'none', padding: 0 }}>
               {publications.map(pub => (
                 <li key={pub.slug} style={{ padding: '1.5rem 0', borderBottom: '1px solid var(--border)' }}>
@@ -150,7 +151,7 @@ export default async function AboutPage() {
                 { label: 'Portfolio', value: 'daramolajo.co.uk', href: 'https://daramolajo.co.uk' },
                 { label: 'ORCID', value: '0009-0006-0347-0499', href: 'https://orcid.org/0009-0006-0347-0499' },
                 { label: 'Google Scholar', value: 'D.J. Omoyele', href: 'https://scholar.google.co.uk/citations?user=gw0w3s4AAAAJ&hl=en' },
-                { label: 'LinkedIn', value: 'daramola-omoyele', href: 'https://www.linkedin.com/in/daramola-omoyele-bbb006244/' },
+                { label: 'LinkedIn', value: 'joseph-omoyele', href: 'https://www.linkedin.com/in/joseph-omoyele-bbb006244/' },
                 { label: 'Location', value: 'Colchester, Essex, United Kingdom', href: null },
               ].map(({ label, value, href, isButton }) => (
                 <div key={label} style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>

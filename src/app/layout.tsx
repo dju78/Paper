@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   metadataBase: new URL('https://omoyelejd.co.uk'),
   title: 'Daramola Joseph Omoyele | Economist, Policy Researcher & Data Analyst',
-  description: 'Academic repository and research portfolio of Daramola Joseph Omoyele. Explore research on digital governance, tax policy, and development economics.',
+  description: 'Research by Daramola Joseph Omoyele on tax administration, digital governance and development economics: journal articles, working papers and books.',
   openGraph: {
     title: 'Research & Publications | Daramola Joseph Omoyele',
     description: 'Academic repository and research portfolio focused on Digital Governance, Tax Policy, and Political Economy.',
@@ -19,11 +19,12 @@ export const metadata: Metadata = {
       },
     ],
     type: 'website',
+    locale: 'en_GB',
   },
   twitter: {
-    card: 'summary_large_image',
+    card: 'summary',
     title: 'Research & Publications | Daramola Joseph Omoyele',
-    description: 'Academic archive and research portfolio.',
+    description: 'Research on tax administration, digital governance and development economics.',
     images: ['/new-logo.png'],
   },
   icons: {
@@ -77,11 +78,15 @@ const jsonLd = {
         name: 'Univelcity Computing',
         address: { '@type': 'PostalAddress', addressCountry: 'GB' },
       },
+      alumniOf: [
+        { '@type': 'CollegeOrUniversity', name: 'University of Essex' },
+        { '@type': 'CollegeOrUniversity', name: 'University of Ilorin' },
+      ],
       sameAs: [
         'https://daramolajo.co.uk',
         'https://orcid.org/0009-0006-0347-0499',
         'https://scholar.google.co.uk/citations?user=gw0w3s4AAAAJ&hl=en',
-        'https://www.linkedin.com/in/daramola-omoyele-bbb006244/',
+        'https://www.linkedin.com/in/joseph-omoyele-bbb006244/',
         'https://github.com/dju78',
         'https://www.amazon.com/author/daramola_omoyele',
       ],
@@ -94,15 +99,7 @@ const jsonLd = {
       description:
         'Academic repository and research portfolio focused on Digital Governance, Tax Policy, and Political Economy.',
       publisher: { '@id': 'https://omoyelejd.co.uk/#person' },
-      inLanguage: 'en',
-      potentialAction: {
-        '@type': 'SearchAction',
-        target: {
-          '@type': 'EntryPoint',
-          urlTemplate: 'https://omoyelejd.co.uk/?search={search_term_string}',
-        },
-        'query-input': 'required name=search_term_string',
-      },
+      inLanguage: 'en-GB',
     },
   ],
 }
@@ -113,7 +110,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <head>
         <script src="https://identity.netlify.com/v1/netlify-identity-widget.js" async></script>
         <script

@@ -28,4 +28,7 @@ abstract: This paper revisits the relationship between health expenditure and
   structural and long-run interpretation of these complementarities than with a
   short-run within-country dynamic, while also highlighting the limits of
   short-panel identification for slow-moving national characteristics.
+publication_date: "2026-04-23"
+citation_apa: "Omoyele, D. J. (2026). Health Expenditure and Life Expectancy: Cross-Country Panel Evidence on the Moderating Role of Education and Infrastructure. SocArXiv. https://doi.org/10.31235/osf.io/yr8bk_v1"
+citation_bibtex: "@misc{omoyele2026health,\n  title={Health Expenditure and Life Expectancy: Cross-Country Panel Evidence on the Moderating Role of Education and Infrastructure},\n  author={Omoyele, Daramola Joseph},\n  year={2026},\n  publisher={SocArXiv},\n  doi={10.31235/osf.io/yr8bk_v1}\n}"
 ---
