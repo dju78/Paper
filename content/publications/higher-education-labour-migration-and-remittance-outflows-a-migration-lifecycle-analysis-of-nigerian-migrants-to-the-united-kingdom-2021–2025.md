@@ -4,17 +4,15 @@ title: "Higher Education, Labour Migration, and Remittance Outflows: A Migration
 year: 2026
 type: Working Papers / Preprints
 journal: SocArXiv
-doi: 10.31219/osf.io/guzxs_v1
+doi: 10.31235/osf.io/guzxs_v1
 topics:
   - Public Policy
   - Migration and International Education
   - UK Policy and Administrative Reform
   - Nigeria Governance Studies
 pdf: ""
-external_url: https://ideas.repec.org/p/osf/socarx/guzxs_v1.html
-citation_apa: 'Omoyele, Daramola Joseph, 2026. "Higher Education, Labour
-  Migration, and Remittance Outflows: A Migration Lifecycle Analysis of Nigerian
-  Migrants to the United Kingdom, 2021–2025," SocArXiv guzxs_v1,'
+external_url: https://osf.io/preprints/socarxiv/guzxs_v1
+citation_apa: "Omoyele, D. J. (2026). Higher Education, Labour Migration, and Remittance Outflows: A Migration Lifecycle Analysis of Nigerian Migrants to the United Kingdom, 2021–2025. SocArXiv. https://doi.org/10.31235/osf.io/guzxs_v1"
 abstract: "The United Kingdom–Nigeria migration corridor has expanded
   substantially since 2021, generating significant public and policy debate in
   both countries. Existing scholarship tends to evaluate the economic impact of
@@ -38,41 +36,6 @@ abstract: "The United Kingdom–Nigeria migration corridor has expanded
   remittances finance the education of subsequent migrant cohorts, rendering the
   corridor self-reproducing. Policy implications are drawn for both the United
   Kingdom's immigration framework and Nigeria's diaspora engagement strategy."
+publication_date: "2026-04-11"
+citation_bibtex: "@misc{omoyele2026migration,\n  title={Higher Education, Labour Migration, and Remittance Outflows: A Migration Lifecycle Analysis of Nigerian Migrants to the United Kingdom, 2021–2025},\n  author={Omoyele, Daramola Joseph},\n  year={2026},\n  publisher={SocArXiv},\n  doi={10.31235/osf.io/guzxs_v1}\n}"
 ---
-\---
-
-title: "Higher Education, Labour Migration and Remittance Outflows: A Migration Lifecycle Analysis"
-
-year: "2026"
-
-type: "Working Papers / Preprints"
-
-publisher: "SSRN"
-
-externalUrl: ""
-
-topics:
-
-\- Migration and International Education
-
-\- Development Economics
-
-\- Public Policy
-
-apaCitation: "Omoyele, D. J. (2026). Higher education, labour migration and remittance outflows: A migration lifecycle analysis."
-
-bibtexCitation: ""
-
-abstract: "This paper examines the relationship between higher education, labour migration and remittance outflows within a migration lifecycle framework."
-
-\---
-
-
-
-This working paper examines how higher education, labour migration and remittance outflows interact within a migration lifecycle framework.
-
-
-
-\*\*Publication type:\*\* Working Paper / Preprint  
-
-\*\*Year:\*\* 2026

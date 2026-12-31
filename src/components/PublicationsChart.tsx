@@ -51,7 +51,8 @@ export default function PublicationsChart({ publications }: PublicationsChartPro
     // For horizontal bar chart, sort ascending so the largest bar is at the top
     const topicData = Object.entries(topicCount)
       .map(([name, value]) => ({ name, value }))
-      .sort((a, b) => a.value - b.value);
+      .sort((a, b) => a.value - b.value)
+      .slice(-10);
 
     return { typeData, topicData };
   }, [publications]);
@@ -87,8 +88,9 @@ export default function PublicationsChart({ publications }: PublicationsChartPro
     
     // Simplify long names for the pie chart label
     let shortName = name;
-    if (name.includes('Working Papers')) shortName = 'Working Papers';
+    if (name.includes('Working Papers')) shortName = 'Papers';
     if (name.includes('Books')) shortName = 'Books';
+    if (name.includes('Journal')) shortName = 'Journals';
 
     return (
       <text x={x} y={y} fill="var(--text-main)" fontSize="0.75rem" fontWeight="500" textAnchor={x > cx ? 'start' : 'end'} dominantBaseline="central">
@@ -134,7 +136,7 @@ export default function PublicationsChart({ publications }: PublicationsChartPro
 
       {/* Bar Chart: By Topic */}
       <div className="card" style={{ padding: '2rem 1.5rem', display: 'flex', flexDirection: 'column' }}>
-        <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', textAlign: 'center', fontFamily: 'Inter, sans-serif', color: 'var(--text-main)' }}>By Research Topic</h3>
+        <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', textAlign: 'center', fontFamily: 'Inter, sans-serif', color: 'var(--text-main)' }}>Main Research Topics</h3>
         <figure style={{ width: '100%', height: 350, flexGrow: 1, margin: 0 }}>
           <div style={{ width: '100%', height: '100%' }} aria-hidden="true">
             <ResponsiveContainer width="100%" height="100%">
@@ -162,7 +164,7 @@ export default function PublicationsChart({ publications }: PublicationsChartPro
             </ResponsiveContainer>
           </div>
           <figcaption className="sr-only">
-            Horizontal bar chart showing publications by topic: {topicData.map(d => `${d.name} ${d.value}`).join(', ')}
+            Horizontal bar chart showing the ten most common topics: {topicData.map(d => `${d.name} ${d.value}`).join(', ')}
           </figcaption>
         </figure>
       </div>

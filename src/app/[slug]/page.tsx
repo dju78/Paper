@@ -15,7 +15,7 @@ export async function generateMetadata(
   const { slug } = await params;
   const pub = await getPublicationData(slug);
   const description = pub.abstract
-    ? pub.abstract.slice(0, 160).replace(/\n/g, ' ')
+    ? shorten(pub.abstract, 155)
     : `Read ${pub.title} by Daramola Joseph Omoyele.`;
 
   return {
@@ -28,12 +28,13 @@ export async function generateMetadata(
       description,
       url: `${BASE_URL}/${slug}`,
       type: 'article',
-      publishedTime: pub.publication_date || `${pub.year}-01-01`,
+      ...(pub.publication_date ? { publishedTime: pub.publication_date } : {}),
       ...(pub.cover_image ? { images: [pub.cover_image.startsWith("http") ? pub.cover_image : `${BASE_URL}${pub.cover_image.startsWith("/") ? "" : "/"}${pub.cover_image}`] } : {}),
       authors: authorsOf(pub),
     },
+    other: scholarTags(pub),
     twitter: {
-      card: 'summary_large_image',
+      card: 'summary',
       title: pub.title,
       description,
     },
@@ -44,6 +45,43 @@ const FOUNDER = 'Daramola Joseph Omoyele';
 /** Everyone credited on the paper, in the published order. Defaults to the site owner. */
 const authorsOf = (pub: Publication) => (pub.authors?.length ? pub.authors : [FOUNDER]);
 
+/** Cut text at a word boundary for search descriptions. */
+function shorten(text: string, max: number) {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if (clean.length <= max) return clean;
+  return `${clean.slice(0, max - 1).replace(/\s+\S*$/, '').replace(/[,;:]$/, '')}…`;
+}
+
+/** Read "Journal (Vol. 14, Issue 1, pp. 33–44)" into its parts. */
+function journalDetails(pub: Publication) {
+  const m = pub.journal?.match(/^(.*?) \(Vol\. (\w+), Issue (\w+)(?:, (?:pp\. (\d+)[–-](\d+)|Article (\d+)))?\)$/);
+  if (!m) return null;
+  return { name: m[1], volume: m[2], issue: m[3], firstPage: m[4] || m[6], lastPage: m[5] };
+}
+
+/** Citation tags that Google Scholar reads. Journal details are given only when page or article numbers are recorded. */
+function scholarTags(pub: Publication): Record<string, string | string[]> {
+  if (pub.type.includes('Book')) return {};
+  const journal = journalDetails(pub);
+  if (pub.type === 'Journal Articles' && !journal?.firstPage) return {};
+  return {
+    citation_title: pub.title,
+    citation_author: authorsOf(pub),
+    citation_publication_date: (pub.publication_date || String(pub.year)).replace(/-/g, '/'),
+    ...(journal
+      ? {
+          citation_journal_title: journal.name,
+          citation_volume: journal.volume,
+          citation_issue: journal.issue,
+          citation_firstpage: journal.firstPage as string,
+          ...(journal.lastPage ? { citation_lastpage: journal.lastPage } : {}),
+        }
+      : {}),
+    ...(pub.doi ? { citation_doi: pub.doi } : {}),
+    ...(pub.pdf ? { citation_pdf_url: `${BASE_URL}${pub.pdf}` } : {}),
+  };
+}
+
 function getYouTubeId(url: string) {
   const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
   const match = url.match(regExp);
@@ -53,7 +91,8 @@ function getYouTubeId(url: string) {
 function ArticleJsonLd({ pub }: { pub: Publication }) {
   const isBook = pub.type === 'Book' || pub.type === 'Books / Handbooks';
   const pageUrl = `${BASE_URL}/${pub.slug}`;
-  const datePublished = pub.publication_date || `${pub.year}-01-01`;
+  // Give the year alone when the exact day is not known.
+  const datePublished = pub.publication_date || String(pub.year);
 
   // Article rich results need an absolute image URL; fall back to the site logo.
   const imageUrl = pub.cover_image
@@ -72,7 +111,7 @@ function ArticleJsonLd({ pub }: { pub: Publication }) {
     name: pub.title,
     abstract: pub.abstract,
     description: pub.abstract
-      ? pub.abstract.slice(0, 250).replace(/\n/g, ' ')
+      ? shorten(pub.abstract, 250)
       : undefined,
     image: [imageUrl],
     author: authorsOf(pub).map((name) => (name === FOUNDER ? {
@@ -88,14 +127,9 @@ function ArticleJsonLd({ pub }: { pub: Publication }) {
     } : { '@type': 'Person', name })),
     publisher: {
       '@type': 'Organization',
-      name: pub.journal || 'Daramola Joseph Omoyele',
-      logo: {
-        '@type': 'ImageObject',
-        url: `${BASE_URL}/new-logo.png`,
-      },
+      name: journalDetails(pub)?.name || pub.journal || 'Daramola Joseph Omoyele',
     },
     datePublished,
-    dateModified: datePublished,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     url: pageUrl,
     inLanguage: 'en',
