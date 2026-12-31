@@ -1,5 +1,5 @@
 [build]
-  command = "pip install -r requirements.txt && (python scripts/fetch_scholar_metrics.py || echo 'Scholar fetch failed, using saved metrics') && npm run build"
+  command = "pip install -r requirements.txt && (timeout 60 python scripts/fetch_scholar_metrics.py || echo 'Scholar fetch failed, using saved metrics') && npm run build"
   publish = "out"
 
 [build.environment]

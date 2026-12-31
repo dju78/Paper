@@ -9,6 +9,7 @@ const publicationsDirectory = path.join(process.cwd(), 'content/publications');
 export interface Publication {
   slug: string;
   title: string;
+  authors?: string[];
   year: number;
   publication_date?: string;
   isbn?: string;

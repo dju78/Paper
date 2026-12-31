@@ -242,3 +242,45 @@ main {
   border-width: 0;
 }
 
+
+/* Menu and publication pages: one column on phones, two on wider screens */
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  align-items: center;
+}
+
+.pub-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+}
+
+.pub-aside {
+  height: fit-content;
+}
+
+@media (min-width: 860px) {
+  .pub-layout {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 4rem;
+  }
+
+  .pub-aside {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav-content {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+
+  .site-nav {
+    gap: 0.5rem 1rem;
+  }
+}

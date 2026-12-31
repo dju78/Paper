@@ -21,7 +21,7 @@ export async function generateMetadata(
   return {
     title: `${pub.title} | Daramola Joseph Omoyele`,
     description,
-    authors: [{ name: 'Daramola Joseph Omoyele' }],
+    authors: authorsOf(pub).map((name) => ({ name })),
     alternates: { canonical: `${BASE_URL}/${slug}` },
     openGraph: {
       title: pub.title,
@@ -30,7 +30,7 @@ export async function generateMetadata(
       type: 'article',
       publishedTime: pub.publication_date || `${pub.year}-01-01`,
       ...(pub.cover_image ? { images: [pub.cover_image.startsWith("http") ? pub.cover_image : `${BASE_URL}${pub.cover_image.startsWith("/") ? "" : "/"}${pub.cover_image}`] } : {}),
-      authors: ['Daramola Joseph Omoyele'],
+      authors: authorsOf(pub),
     },
     twitter: {
       card: 'summary_large_image',
@@ -39,6 +39,10 @@ export async function generateMetadata(
     },
   };
 }
+
+const FOUNDER = 'Daramola Joseph Omoyele';
+/** Everyone credited on the paper, in the published order. Defaults to the site owner. */
+const authorsOf = (pub: Publication) => (pub.authors?.length ? pub.authors : [FOUNDER]);
 
 function getYouTubeId(url: string) {
   const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
@@ -71,7 +75,7 @@ function ArticleJsonLd({ pub }: { pub: Publication }) {
       ? pub.abstract.slice(0, 250).replace(/\n/g, ' ')
       : undefined,
     image: [imageUrl],
-    author: {
+    author: authorsOf(pub).map((name) => (name === FOUNDER ? {
       '@type': 'Person',
       '@id': `${BASE_URL}/#person`,
       name: 'Daramola Joseph Omoyele',
@@ -81,7 +85,7 @@ function ArticleJsonLd({ pub }: { pub: Publication }) {
         'https://orcid.org/0009-0006-0347-0499',
         'https://github.com/dju78',
       ],
-    },
+    } : { '@type': 'Person', name })),
     publisher: {
       '@type': 'Organization',
       name: pub.journal || 'Daramola Joseph Omoyele',
@@ -130,7 +134,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   return (
     <>
       <ArticleJsonLd pub={pub} />
-      <div className="container" style={{ maxWidth: '900px', padding: '4rem 0' }}>
+      <div className="container" style={{ maxWidth: '948px', paddingTop: '4rem', paddingBottom: '4rem' }}>
         <a href="/" style={{ display: 'inline-flex', alignItems: 'center', marginBottom: '2rem', color: 'var(--text-muted)', fontSize: '0.95rem', textDecoration: 'underline' }}>
           ← Back to Archive
         </a>
@@ -164,7 +168,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
               </span>
             )}
           </div>
-          <h1 style={{ fontSize: '2.5rem', marginBottom: '1.5rem', lineHeight: '1.2' }}>{pub.title}</h1>
+          <h1 style={{ fontSize: 'clamp(1.6rem, 6vw, 2.5rem)', marginBottom: '1.5rem', lineHeight: '1.2', overflowWrap: 'anywhere' }}>{pub.title}</h1>
 
           {/* Author block — visible on page and indexed by search engines */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem', marginBottom: '2rem', paddingBottom: '1.5rem', borderBottom: '1px solid var(--border)', flexWrap: 'wrap' }}>
@@ -191,6 +195,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             )}
           </div>
 
+          {authorsOf(pub).length > 1 && (
+            <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
+              <strong>Authors:</strong> {authorsOf(pub).join(', ')}
+            </p>
+          )}
+
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
             {pub.doi && (
               <a href={`https://doi.org/${pub.doi}`} aria-label={`Open DOI for ${pub.title}`} target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ fontSize: '0.9rem' }}>
@@ -212,7 +222,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 300px', gap: '4rem' }}>
+        <div className="pub-layout">
           <section>
             <h2 style={{ marginBottom: '1rem' }}>Abstract</h2>
             <div style={{ fontSize: '1.1rem', color: 'var(--text-main)', lineHeight: '1.8', marginBottom: '3rem' }}>
@@ -313,7 +323,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
             </div>
           </section>
 
-          <aside style={{ position: 'sticky', top: '6rem', height: 'fit-content' }}>
+          <aside className="pub-aside">
             <CitationSection
               citation_apa={pub.citation_apa}
               citation_bibtex={pub.citation_bibtex}

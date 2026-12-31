@@ -4,7 +4,7 @@ year: 2026
 type: "Books / Handbooks"
 journal: "Independently Published"
 doi: ""
-cover_image: "/papers/mtd_book_cover.png"
+cover_image: "/papers/making-tax-digital-book-cover.jpg"
 external_url: "https://www.amazon.co.uk/dp/B0H21N2W7T"
 youtube_url: "https://youtu.be/4S7Ns9Sa9tQ"
 topics: ["Tax Administration and Compliance", "UK Governance Studies", "Public Policy", "Digital Governance", "Making Tax Digital", "MTD-ITSA", "HMRC Self Assessment", "Tax Compliance", "UK Tax Administration", "Digital Tax Reform", "Self-Employed", "Landlords", "Quarterly Reporting", "Tax Gap", "Behavioural Tax Compliance", "UK Fiscal Policy"]

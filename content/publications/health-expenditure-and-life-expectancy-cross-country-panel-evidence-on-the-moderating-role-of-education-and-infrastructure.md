@@ -10,7 +10,6 @@ topics:
   - Development Economics
   - Political Economy
 pdf: /papers/manuscript_v6_final.pdf
-cover_image: https://ideas.repec.org/p/osf/socarx/yr8bk_v1.html
 abstract: This paper revisits the relationship between health expenditure and
   life expectancy by distinguishing between cross-country moderation patterns
   and within-country temporal evidence. Using cross-sectional data for 111

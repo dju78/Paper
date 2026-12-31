@@ -3,6 +3,7 @@ title: Tariff Threats and Digital Tax Sovereignty
 year: 2026
 type: Working Papers / Preprints
 journal: SSRN
+doi: 10.2139/ssrn.6677798
 topics:
   - Tax Administration and Compliance
   - Governance and State Capacity
@@ -12,30 +13,8 @@ topics:
 external_url: https://ssrn.com/abstract=6677798
 citation_apa: Omoyele, D. J. (2026). Tariff threats and digital tax sovereignty.
   SSRN. https://ssrn.com/abstract=6677798
-citation_bibtex: Omoyele, D. J. (2026). Tariff threats and digital tax
-  sovereignty. SSRN. https://ssrn.com/abstract=6677798
-abstract: "New UK tax residents who enter the tax system through Pay-As-You-Earn
-  employment may assume that payroll withholding settles their full obligations,
-  leaving overseas income, including rental receipts, business distributions,
-  and foreign investment returns, undeclared for several years until HMRC
-  detects the discrepancy through intelligence or international data exchange.
-  This paper introduces the Disclosure Timing Gap: the structural interval
-  between the moment a worldwide income obligation first arises for a new UK
-  resident and the moment any administrative mechanism clearly signals that it
-  exists. To close that gap, the paper proposes the Residency Tax Orientation
-  Statement (RTOS), a brief yes-or-no orientation check embedded within HMRC's
-  digital onboarding pathway, including GOV.UK One Login for new individual
-  customers, directing users to existing guidance on overseas income obligations
-  without creating liability, requiring asset disclosure, or triggering
-  enforcement action. Drawing on policy design scholarship, behavioural tax
-  compliance theory, and published HMRC administrative data, the paper develops
-  an evaluation framework for testing whether such an intervention could reduce
-  delayed disclosure and multi-year compliance enquiries. The analysis suggests
-  that a low-cost, well-timed entry-stage prompt within existing digital
-  infrastructure represents a proportionate and testable response to a
-  foreseeable administrative design failure. This paper is a policy design
-  analysis and does not provide individual tax advice; the RTOS proposal would
-  require legal, operational, and data protection review before implementation."
+citation_bibtex: "@misc{omoyele2026tariff,\n  title={Tariff Threats and Digital Tax Sovereignty},\n  author={Omoyele, Daramola Joseph},\n  year={2026},\n  publisher={SSRN},\n  doi={10.2139/ssrn.6677798}\n}"
+abstract: "This paper asks why the United States has opposed the United Kingdom's Digital Services Tax, and what the dispute shows about fiscal sovereignty in a digital economy. It compares the United Kingdom, France, Canada and India between 2018 and 2026, using process tracing and document analysis. It develops the idea of fiscal geopolitics: one state using economic, diplomatic, legal or trade power to shape another state's tax choices. Tariff threats are shown to work mainly as bargaining tools. The UK kept formal control of the tax throughout, but external pressure narrowed its practical room to act."
 ---
 This working paper explores how tariff threats and trade pressure influence national decisions on digital services taxation.
 
@@ -45,10 +24,10 @@ The paper focuses on the relationship between digital tax sovereignty, internati
 
 
 
-\*\*SSRN Abstract ID:\*\* 6677798  
+**SSRN Abstract ID:** 6677798  
 
-\*\*Publication type:\*\* Working Paper / Preprint  
+**Publication type:** Working Paper / Preprint  
 
-\*\*Publisher:\*\* SSRN  
+**Publisher:** SSRN  
 
-\*\*Year:\*\* 2026
+**Year:** 2026
