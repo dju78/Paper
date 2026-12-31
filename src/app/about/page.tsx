@@ -5,11 +5,11 @@ import scholarMetrics from '../../data/scholar_metrics.json';
 
 export const metadata: Metadata = {
   title: 'About | Daramola Joseph Omoyele',
-  description: 'Learn about Daramola Joseph Omoyele — Economist and Senior Data Analyst with 15+ years of experience in applied econometrics, digital governance, and public policy.',
+  description: 'Learn about Daramola Joseph Omoyele — Economist and Data Analyst with 15+ years of experience in applied econometrics, digital governance, and public policy.',
   alternates: { canonical: 'https://omoyelejd.co.uk/about' },
   openGraph: {
     title: 'About Daramola Joseph Omoyele',
-    description: 'Economist and Senior Data Analyst specialising in digital governance, tax administration, and development economics.',
+    description: 'Economist and Data Analyst specialising in digital governance, tax administration, and development economics.',
     url: 'https://omoyelejd.co.uk/about',
     type: 'profile',
   },
@@ -27,7 +27,7 @@ const personJsonLd = {
     'https://www.linkedin.com/in/daramola-omoyele-bbb006244/',
     'https://github.com/dju78',
   ],
-  jobTitle: 'Economist & Senior Data Analyst',
+  jobTitle: 'Economist & Data Analyst',
   worksFor: {
     '@type': 'Organization',
     name: 'Univelcity Computing',
@@ -53,16 +53,16 @@ export default async function AboutPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <div className="container" style={{ padding: '5rem 0' }}>
+      <div className="container" style={{ paddingTop: '5rem', paddingBottom: '5rem' }}>
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
-          <h1 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>Daramola Joseph Omoyele</h1>
+          <h1 style={{ fontSize: '3rem', marginBottom: '0.5rem' }}>Daramola Joseph Omoyele{' '}<span style={{ fontSize: '0.45em', fontWeight: 600, color: 'var(--text-muted)', whiteSpace: 'nowrap' }}>MSc, CNA</span></h1>
           <p style={{ color: 'var(--accent)', fontWeight: '600', fontSize: '1.1rem', marginBottom: '3rem' }}>
-            Economist · Chartered Accountant · Senior Data Analyst · Regulatory &amp; Policy Analytics Specialist
+            Economist · Data Analyst · Regulatory &amp; Policy Analytics Specialist
           </p>
 
           <section style={{ marginBottom: '4rem' }}>
             <p className="lead" style={{ marginBottom: '1.5rem' }}>
-              Daramola Joseph Omoyele is an economist, Chartered Accountant, and senior data analyst whose work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
+              Daramola Joseph Omoyele is an economist and data analyst whose work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
               He currently works in the private sector with Univelcity Computing in the United Kingdom, where he contributes to data-driven analysis, reporting systems, dashboard development, and governance-focused analytics. His work emphasises data quality, analytical rigour, and the production of practical insight for decision-makers operating in complex policy and operational environments.
