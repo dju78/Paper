@@ -4,8 +4,8 @@ year: 2026
 type: "Books / Handbooks"
 journal: "Independently Published"
 doi: ""
-cover_image: "https://m.media-amazon.com/images/I/61XYs70eXHL._SL1000_.jpg"
-external_url: "https://www.amazon.com/dp/B0HRCGMWMF"
+cover_image: "/papers/power-bi-cover.jpg"
+external_url: "https://www.amazon.co.uk/dp/B0HRCGMWMF"
 topics: ["Business Intelligence", "Data Analytics", "Power BI", "Power Query", "DAX", "Data Modelling", "Dashboards", "Data Visualisation", "Performance Measurement", "Financial Analysis", "Survey Analysis", "Portfolio Development"]
 citation_apa: "Omoyele, D. J. (2026). Power BI for Business Intelligence and Data Analytics: From Raw Data to Professional Dashboards. Independently Published. ISBN: 979-8141896279."
 citation_bibtex: "@book{omoyele2026powerbi,\n  title={Power BI for Business Intelligence and Data Analytics: From Raw Data to Professional Dashboards},\n  author={Omoyele, D.J.},\n  year={2026},\n  publisher={Independently Published},\n  isbn={9798141896279},\n  asin={B0HRCGMWMF}\n}"

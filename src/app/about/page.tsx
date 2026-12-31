@@ -30,7 +30,7 @@ const personJsonLd = {
   jobTitle: 'Economist & Senior Data Analyst',
   worksFor: {
     '@type': 'Organization',
-    name: 'Univelcity Consulting',
+    name: 'Univelcity Computing',
     address: { '@type': 'PostalAddress', addressCountry: 'GB' },
   },
   email: 'mailto:dju78@omoyelejd.co.uk',
@@ -65,7 +65,7 @@ export default async function AboutPage() {
               Daramola Joseph Omoyele is an economist, Chartered Accountant, and senior data analyst whose work sits at the intersection of applied economics, public policy, and regulatory governance. His research focuses on how administrative systems, institutional design, and compliance structures shape economic behaviour, policy implementation, and state effectiveness.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
-              He currently works in the private sector with Univelcity Consulting in the United Kingdom, where he contributes to data-driven analysis, reporting systems, dashboard development, and governance-focused analytics. His work emphasises data quality, analytical rigour, and the production of practical insight for decision-makers operating in complex policy and operational environments.
+              He currently works in the private sector with Univelcity Computing in the United Kingdom, where he contributes to data-driven analysis, reporting systems, dashboard development, and governance-focused analytics. His work emphasises data quality, analytical rigour, and the production of practical insight for decision-makers operating in complex policy and operational environments.
             </p>
             <p style={{ marginBottom: '1.5rem', lineHeight: '1.9' }}>
               Before this, he developed substantial experience in the public service, where he worked on financial analysis, policy reporting, performance assessment, and administrative data improvement. These roles strengthened his interest in institutional performance, compliance systems, public accountability, and the practical realities of governance.

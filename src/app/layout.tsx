@@ -129,7 +129,7 @@ export default function RootLayout({
             <a href="/" className="logo" aria-label="Daramola Joseph Omoyele — Home">
               <img src="/new-logo.png" alt="Daramola Joseph Omoyele (DJO) logo" className="logo-img" />
             </a>
-            <nav style={{ display: 'flex', gap: '2rem', alignItems: 'center' }}>
+            <nav className="site-nav">
               <a href="/" style={{ fontSize: '0.95rem', fontWeight: '500' }}>Home</a>
               <a href="/about" style={{ fontSize: '0.95rem', fontWeight: '500' }}>About</a>
               <a href="/publications" style={{ fontSize: '0.95rem', fontWeight: '500' }}>Publications</a>

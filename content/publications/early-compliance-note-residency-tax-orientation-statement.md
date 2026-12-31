@@ -11,9 +11,9 @@ topics:
   - Public Policy
 cover_image: ""
 external_url: http://dx.doi.org/10.2139/ssrn.6394419
-citation_apa: "Omoyele, D. J. (2026). Automated decision-making in UK SMEs:
-  Operational compliance challenges under Article 22 UK GDPR. SSRN.
-  https://ssrn.com/abstract=6387798"
+citation_apa: "Omoyele, D. J. (2026). Early compliance note: Residency Tax Orientation
+  Statement (RTOS). Improving early compliance for individuals becoming UK tax
+  residents. SSRN. https://ssrn.com/abstract=6394419"
 abstract: This policy note proposes a Residency Tax Orientation Statement
   (RTOS), a short early-guidance mechanism delivered when new UK tax residents
   first create a Government Gateway account. A recurring compliance pattern

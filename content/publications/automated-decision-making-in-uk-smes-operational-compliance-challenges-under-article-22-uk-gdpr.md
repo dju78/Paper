@@ -4,7 +4,7 @@ title: "Automated Decision-Making in UK SMEs: Operational Compliance Challenges
 year: 2026
 type: Working Papers / Preprints
 journal: SSRN
-doi: 10.2139/ssrn.6266378
+doi: 10.2139/ssrn.6387798
 topics:
   - Digital Governance
   - UK Policy and Administrative Reform
