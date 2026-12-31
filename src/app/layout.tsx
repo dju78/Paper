@@ -65,7 +65,6 @@ const jsonLd = {
       '@id': 'https://omoyelejd.co.uk/#person',
       name: 'Daramola Joseph Omoyele',
       alternateName: 'DJO',
-      honorificSuffix: 'MSc, CNA',
       url: 'https://omoyelejd.co.uk',
       image: 'https://omoyelejd.co.uk/new-logo.png',
       jobTitle: [
