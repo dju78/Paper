@@ -33,7 +33,6 @@ export const metadata: Metadata = {
     'Daramola Joseph Omoyele',
     'DJO',
     'Economist',
-    'Chartered Accountant',
     'Data Analyst',
     'Regulatory and Policy Analytics',
     'Tax Policy',
@@ -70,13 +69,12 @@ const jsonLd = {
       image: 'https://omoyelejd.co.uk/new-logo.png',
       jobTitle: [
         'Economist',
-        'Chartered Accountant',
         'Data Analyst',
         'Regulatory & Policy Analytics Specialist',
       ],
       worksFor: {
         '@type': 'Organization',
-        name: 'Univelcity Consulting',
+        name: 'Univelcity Computing',
         address: { '@type': 'PostalAddress', addressCountry: 'GB' },
       },
       sameAs: [

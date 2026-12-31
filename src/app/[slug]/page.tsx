@@ -181,7 +181,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                   <a href="/about" style={{ color: 'inherit', textDecoration: 'underline' }}>Daramola Joseph Omoyele</a>
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-                  Economist &amp; Senior Data Analyst ·{' '}
+                  Economist &amp; Data Analyst ·{' '}
                   <a href="https://orcid.org/0009-0006-0347-0499" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>
                     ORCID: 0009-0006-0347-0499
                   </a>

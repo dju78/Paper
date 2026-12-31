@@ -14,11 +14,11 @@ export default async function Page() {
             Daramola Joseph Omoyele
           </h1>
           <p style={{ color: 'var(--accent)', fontWeight: '600', fontSize: '1rem', marginBottom: '2.5rem', letterSpacing: '0.01em' }}>
-            Economist · Chartered Accountant · Data Analyst · Regulatory &amp; Policy Analytics Specialist
+            Economist · Data Analyst · Regulatory &amp; Policy Analytics Specialist
           </p>
 
           <p style={{ fontSize: '1.1rem', lineHeight: '1.9', marginBottom: '1.25rem', color: 'var(--text-main)' }}>
-            Daramola Joseph Omoyele is an economist, Chartered Accountant, and senior data analyst whose work focuses on the intersection of public policy, regulatory governance, digital administration, and applied economic analysis. His research explores how institutions, compliance systems, and administrative design influence economic outcomes, public accountability, and state capacity.
+            Daramola Joseph Omoyele is an economist, research and data analyst, and founder of Jomovate Digital Labs. He holds an MSc in Economics with Data Analytics from the University of Essex and a BSc in Economics from the University of Ilorin, and is a Certified National Accountant (Nigeria). His work focuses on the intersection of public policy, regulatory governance, digital administration, and applied economic analysis. His research explores how institutions, compliance systems, and administrative design influence economic outcomes, public accountability, and state capacity.
           </p>
           <p style={{ fontSize: '1.1rem', lineHeight: '1.9', marginBottom: '1.25rem', color: 'var(--text-main)' }}>
             With experience spanning both private-sector analytics and public service, he brings a practical and interdisciplinary perspective to questions of development, taxation, digital governance, and institutional performance. His work is guided by a commitment to rigorous, policy-relevant research that connects empirical analysis with real-world governance challenges.
